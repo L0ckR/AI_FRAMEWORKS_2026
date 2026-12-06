@@ -1,0 +1,9 @@
+lab,algorithm,task,implementation,stage,features,params,macro_f1,accuracy,mae,rmse
+4,Forest,classification,sklearn,baseline,basic,"{""n_estimators"": 18, ""max_depth"": 8, ""min_samples_leaf"": 2, ""max_features"": ""sqrt""}",0.41780004162145185,0.4423514127963625,,
+4,Forest,regression,sklearn,baseline,basic,"{""n_estimators"": 18, ""max_depth"": 8, ""min_samples_leaf"": 2, ""max_features"": null}",,,0.6218605196026853,0.801841627518704
+4,Forest,classification,sklearn,selected,extended,"{""n_estimators"": 36, ""max_depth"": 13, ""min_samples_leaf"": 2, ""max_features"": ""sqrt""}",0.6769115225640266,0.6862617733030204,,
+4,Forest,regression,sklearn,selected,extended,"{""n_estimators"": 36, ""max_depth"": 13, ""min_samples_leaf"": 2, ""max_features"": null}",,,0.5798825548071191,0.7535106471877089
+4,Forest,classification,numpy,baseline,basic,"{""n_estimators"": 18, ""max_depth"": 8, ""min_samples_leaf"": 2, ""max_features"": ""sqrt""}",0.4440046400192088,0.46151347840207857,,
+4,Forest,regression,numpy,baseline,basic,"{""n_estimators"": 18, ""max_depth"": 8, ""min_samples_leaf"": 2, ""max_features"": null}",,,0.6210168586664128,0.803783989808393
+4,Forest,classification,numpy,selected,extended,"{""n_estimators"": 36, ""max_depth"": 13, ""min_samples_leaf"": 2, ""max_features"": ""sqrt""}",0.730865051685175,0.7362780123416693,,
+4,Forest,regression,numpy,selected,extended,"{""n_estimators"": 36, ""max_depth"": 13, ""min_samples_leaf"": 2, ""max_features"": null}",,,0.5880169277972238,0.7614150971433854

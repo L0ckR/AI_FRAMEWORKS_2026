@@ -1,0 +1,9 @@
+lab,algorithm,task,implementation,stage,features,params,macro_f1,accuracy,mae,rmse
+3,Tree,classification,sklearn,baseline,basic,"{""max_depth"": 6, ""min_samples_leaf"": 1}",0.12963935311892083,0.157193894121468,,
+3,Tree,regression,sklearn,baseline,basic,"{""max_depth"": 6, ""min_samples_leaf"": 1}",,,0.6325392150337612,0.8202893458256849
+3,Tree,classification,sklearn,selected,extended,"{""max_depth"": 12, ""min_samples_leaf"": 4}",0.4079554770163668,0.4004546930821695,,
+3,Tree,regression,sklearn,selected,basic,"{""max_depth"": 6, ""min_samples_leaf"": 1}",,,0.6325392150337612,0.8202893458256849
+3,Tree,classification,numpy,baseline,basic,"{""max_depth"": 6, ""min_samples_leaf"": 1}",0.13773567352260604,0.16466385189996752,,
+3,Tree,regression,numpy,baseline,basic,"{""max_depth"": 6, ""min_samples_leaf"": 1}",,,0.6246226195284467,0.8090439979491553
+3,Tree,classification,numpy,selected,extended,"{""max_depth"": 12, ""min_samples_leaf"": 4}",0.46522667855877003,0.4598895745371874,,
+3,Tree,regression,numpy,selected,basic,"{""max_depth"": 6, ""min_samples_leaf"": 1}",,,0.6246226195284467,0.8090439979491553

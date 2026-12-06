@@ -1,0 +1,34 @@
+{
+  "runtime": "Google Colab CPU",
+  "platform": "Linux",
+  "python": "3.13.18",
+  "packages": {
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1",
+    "pandas": "2.2.3",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0",
+    "matplotlib": "3.10.0",
+    "matplotlib-inline": "0.2.2",
+    "nbclient": "0.10.4",
+    "nbformat": "5.11.1",
+    "ipykernel": "6.17.1"
+  },
+  "started_utc": "2026-12-06T22:37:26.014979+00:00",
+  "completed_utc": "2026-12-06T22:43:46.395709+00:00",
+  "elapsed_seconds": 380,
+  "threads": 1,
+  "csv_sha256": {
+    "lab_01.csv": "dde3225b5c8d51c6219d3e7a9e503a6a9a2c4bb23dd3d160484d8347f6a4bbd6",
+    "lab_01_cv.csv": "89ebb4bdb06f02618f0438d9b174dadfcf04593cefc4d2e0043d8f39c1dabcf8",
+    "lab_02.csv": "656d20b943f1f7bcee1191cab0dad86ffdcd29fc4eadaa62d21a665bcd13f81f",
+    "lab_02_cv.csv": "4e3087cc6de7a08f132af57fa69ae826ee49340cd05271505531385d5c20b861",
+    "lab_03.csv": "f60454fe3cb222fc05dbdff218239ff40b423cfcf9ec0acb0ae42945371ae47d",
+    "lab_03_cv.csv": "cf7767f9270745c8817451272e62f6ad9fc31837266dbf12ec688561f3ba650a",
+    "lab_04.csv": "84f145ac223ce37b32960e92602d0da5686f57765ff1fcb413718becc05db793",
+    "lab_04_cv.csv": "d755c5264fdb500087c08888d9a1f6d3907a7b72774dc047d6d981b2b038cb26",
+    "lab_05.csv": "4e2eb50ad6c790474399aa0447de0dc987a49393209e1135f8a2863a56e632d6",
+    "lab_05_cv.csv": "61c92b24883d252094cd7036582d306da392cadad3cd3d40f0691265289e3fa5"
+  }
+}

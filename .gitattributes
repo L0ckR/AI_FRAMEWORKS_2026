@@ -1,0 +1,3 @@
+# CSV artifacts retain the byte representation hashed on Colab.
+reports/*.csv text eol=lf
+notebooks/*.ipynb text eol=lf

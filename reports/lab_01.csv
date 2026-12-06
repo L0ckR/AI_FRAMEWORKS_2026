@@ -1,0 +1,9 @@
+lab,algorithm,task,implementation,stage,features,params,macro_f1,accuracy,mae,rmse
+1,KNN,classification,sklearn,baseline,basic,"{""n_neighbors"": 5, ""weights"": ""uniform""}",0.6160739139923487,0.6174082494316336,,
+1,KNN,regression,sklearn,baseline,basic,"{""n_neighbors"": 5, ""weights"": ""uniform""}",,,0.6876615384615384,0.8748264003613693
+1,KNN,classification,sklearn,selected,extended,"{""n_neighbors"": 9, ""weights"": ""distance""}",0.7738411637179072,0.7765508281909711,,
+1,KNN,regression,sklearn,selected,extended,"{""n_neighbors"": 9, ""weights"": ""distance""}",,,0.6260106005854457,0.8092478795531256
+1,KNN,classification,numpy,baseline,basic,"{""n_neighbors"": 5, ""weights"": ""uniform""}",0.6160739139923487,0.6174082494316336,,
+1,KNN,regression,numpy,baseline,basic,"{""n_neighbors"": 5, ""weights"": ""uniform""}",,,0.6882153846153846,0.8753464369124858
+1,KNN,classification,numpy,selected,extended,"{""n_neighbors"": 9, ""weights"": ""distance""}",0.7738411637179072,0.7765508281909711,,
+1,KNN,regression,numpy,selected,extended,"{""n_neighbors"": 9, ""weights"": ""distance""}",,,0.6256457841874186,0.8089895627816

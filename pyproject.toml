@@ -1,0 +1,15 @@
+[build-system]
+requires = ["flit_core>=3.9,<4"]
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "ai_labs"
+version = "0.1.0"
+description = "Пять лабораторных работ по классификации и регрессии"
+authors = [{name = "Далгат Ибрагимов"}]
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  "numpy", "scipy", "pandas", "scikit-learn>=1.4", "joblib", "threadpoolctl",
+  "matplotlib", "nbformat", "nbclient", "ipykernel",
+]

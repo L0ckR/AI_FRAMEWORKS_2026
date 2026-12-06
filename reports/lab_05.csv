@@ -1,0 +1,9 @@
+lab,algorithm,task,implementation,stage,features,params,macro_f1,accuracy,mae,rmse
+5,Boosting,classification,sklearn,baseline,basic,"{""n_estimators"": 12, ""max_depth"": 2, ""learning_rate"": 0.1, ""min_samples_leaf"": 12, ""max_bins"": 16}",0.427918379154895,0.4345566742448847,,
+5,Boosting,regression,sklearn,baseline,basic,"{""n_estimators"": 12, ""max_depth"": 2, ""learning_rate"": 0.1, ""min_samples_leaf"": 12, ""max_bins"": 16}",,,0.6456882159960426,0.8201208120581892
+5,Boosting,classification,sklearn,selected,extended,"{""n_estimators"": 12, ""max_depth"": 2, ""learning_rate"": 0.1, ""min_samples_leaf"": 12, ""max_bins"": 16}",0.5760649695140706,0.5794088989931796,,
+5,Boosting,regression,sklearn,selected,extended,"{""n_estimators"": 24, ""max_depth"": 3, ""learning_rate"": 0.15, ""min_samples_leaf"": 12, ""max_bins"": 16}",,,0.5912247471493356,0.7680338359139817
+5,Boosting,classification,numpy,baseline,basic,"{""n_estimators"": 12, ""max_depth"": 2, ""learning_rate"": 0.1, ""min_samples_leaf"": 12, ""max_bins"": 16}",0.12689405758682784,0.17765508281909712,,
+5,Boosting,regression,numpy,baseline,basic,"{""n_estimators"": 12, ""max_depth"": 2, ""learning_rate"": 0.1, ""min_samples_leaf"": 12, ""max_bins"": 16}",,,0.6456882159699638,0.8201208120666196
+5,Boosting,classification,numpy,selected,extended,"{""n_estimators"": 12, ""max_depth"": 2, ""learning_rate"": 0.1, ""min_samples_leaf"": 12, ""max_bins"": 16}",0.17007927180353488,0.22637219876583306,,
+5,Boosting,regression,numpy,selected,extended,"{""n_estimators"": 24, ""max_depth"": 3, ""learning_rate"": 0.15, ""min_samples_leaf"": 12, ""max_bins"": 16}",,,0.5895975754178355,0.7663331412236716
